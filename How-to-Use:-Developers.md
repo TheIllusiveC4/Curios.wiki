@@ -13,7 +13,7 @@ The `CurioIMCMessage` object has several methods for controlling the attributes 
 * `setHidden(boolean)`: Determines if the slots for this curio type will show up in the default Curios GUI.
 
 ## Registering Curio Slot Icons
-By default, all curio types will have generic slot icons. In order to register a unique slot icon, call `CuriosAPI#registerIcon(String, ResourceLocation)` during the `FMLClientSetupEvent` phase. The first parameter is the unique identifier of the curio type and the second parameter is the resource location for the slot icon. If multiple mods try to register an icon for the same identifier, only one will be chosen and stitched into the texture atlas (preventing redundancies). 
+By default, all curio types except for certain commonly used ones (see [here](https://github.com/TheIllusiveC4/Curios/blob/master/src/main/java/top/theillusivec4/curios/api/CurioTags.java)) will have generic slot icons. In order to register a unique slot icon, call `CuriosAPI#registerIcon(String, ResourceLocation)` during the `FMLClientSetupEvent` phase. The first parameter is the unique identifier of the curio type and the second parameter is the resource location for the slot icon. If multiple mods try to register an icon for the same identifier, only one will be chosen and stitched into the texture atlas (preventing redundancies). 
 
 ## Marking Items with Curio Types
 Curio item classification relies on the vanilla tag system. Read more about tags [here](https://minecraft.gamepedia.com/Tag). You just need to add an appropriate json file to your resources folder.
