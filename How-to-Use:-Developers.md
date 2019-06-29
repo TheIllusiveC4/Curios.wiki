@@ -3,7 +3,7 @@ Registering new curio types will always happen through InterModComms (IMC). Use 
 
 The first String parameter is the modid for Curios ("curios").
 
-The second String parameter is a valid method type for IMC processing. The valid types can be found in `CuriosAPI.IMC`. Currently there are only two, `REGISTER_TYPE` for registrations and `MODIFY_TYPE` for modifications.
+The second String parameter is a valid method type for IMC processing. The valid types can be found in `CuriosAPI.IMC`. Currently there are only two, `REGISTER_TYPE` for type registrations and `MODIFY_TYPE` for modifications of types. (Note: There is also `REGISTER_ICON` for icon registrations, but that is discussed later.)
 
 The third parameter is a supplier of the format `() -> new CurioIMCMessage(String)`, with the inner String parameter being a unique identifier for the curio type. Note that duplicate identifiers across multiple mods will be merged together. It is recommended to use identifiers that are as common and generic as possible for your particular use-case to avoid redundancies.
 
@@ -13,7 +13,7 @@ The `CurioIMCMessage` object has several methods for controlling the attributes 
 * `setHidden(boolean)`: Determines if the slots for this curio type will show up in the default Curios GUI.
 
 ## Registering Curio Slot Icons
-By default, all curio types except for certain commonly used ones (see [here](https://github.com/TheIllusiveC4/Curios/blob/master/src/main/java/top/theillusivec4/curios/api/CurioTags.java)) will have generic slot icons. In order to register a unique slot icon, call `CuriosAPI#registerIcon(String, ResourceLocation)` during the `FMLClientSetupEvent` phase. The first parameter is the unique identifier of the curio type and the second parameter is the resource location for the slot icon. If multiple mods try to register an icon for the same identifier, only one will be chosen and stitched into the texture atlas (preventing redundancies). 
+By default, all curio types except for certain commonly used ones (see [here](https://github.com/TheIllusiveC4/Curios/blob/master/src/main/java/top/theillusivec4/curios/api/CurioTags.java)) will have generic slot icons. In order to register a unique slot icon, send an IMC message as explained above with the Curios type registrations. The difference is that instead of sending a CurioIMCMessage instance, you will send something like `() -> new Tuple<>(String, ResourceLocation)` The first parameter is the unique identifier of the curio type and the second parameter is the resource location for the slot icon. If multiple mods try to register an icon for the same identifier, only one will be chosen (preventing redundancies).
 
 ## Marking Items with Curio Types
 Curio item classification relies on the vanilla tag system. Read more about tags [here](https://minecraft.gamepedia.com/Tag). You just need to add an appropriate json file to your resources folder.
