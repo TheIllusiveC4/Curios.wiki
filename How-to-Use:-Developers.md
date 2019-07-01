@@ -12,6 +12,10 @@ The `CurioIMCMessage` object has several methods for controlling the attributes 
 * `setEnabled(boolean)`: Determines if the curio type is enabled by default. Disabling this will still trigger registration, but players will not be given any slots related to this type at the beginning. This does not guarantee that the player cannot enable slots for this type later on.
 * `setHidden(boolean)`: Determines if the slots for this curio type will show up in the default Curios GUI.
 
+### Language Keys
+
+The default Curio GUI has hovered tooltips that identify the slots using lang file entries. The key format is `curios.identifier.<name>`. If you want your curio slot to use the default GUI, you will want to make sure that you have the appropriate language key entry in order to format the tooltip correctly.
+
 ## Registering Curio Slot Icons
 By default, all curio types except for certain commonly used ones (see [here](https://github.com/TheIllusiveC4/Curios/blob/master/src/main/java/top/theillusivec4/curios/api/CurioTags.java)) will have generic slot icons. In order to register a unique slot icon, send an IMC message as explained above with the Curios type registrations. The difference is that instead of sending a CurioIMCMessage instance, you will send something like `() -> new Tuple<>(String, ResourceLocation)` The first parameter is the unique identifier of the curio type and the second parameter is the resource location for the slot icon. If multiple mods try to register an icon for the same identifier, only one will be chosen (preventing redundancies).
 
