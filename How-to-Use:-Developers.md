@@ -14,7 +14,7 @@ The `CurioIMCMessage` object has several methods for controlling the attributes 
 
 ### Language Keys
 
-The default Curio GUI has hovered tooltips that identify the slots using lang file entries. The key format is `curios.identifier.<name>`. If you want your curio slot to use the default GUI, you will want to make sure that you have the appropriate language key entry in your lang files in order to format the tooltip correctly.
+The default Curio GUI has hovered tooltips that identify the slots using lang file entries. The key format is `curios.identifier.<name>`. If you want your curio slot to use the default GUI and you are not using one of the common curio identifiers included in Curios, you will want to make sure that you have the appropriate language key entry in your lang files in order to format the tooltip correctly.
 
 ## Registering Curio Slot Icons
 By default, all curio types except for certain commonly used ones (see [here](https://github.com/TheIllusiveC4/Curios/blob/master/src/main/java/top/theillusivec4/curios/api/CurioTags.java)) will have generic slot icons. In order to register a unique slot icon, send an IMC message as explained above with the Curios type registrations. The difference is that instead of sending a CurioIMCMessage instance, you will send something like `() -> new Tuple<>(String, ResourceLocation)` The first parameter is the unique identifier of the curio type and the second parameter is the resource location for the slot icon. If multiple mods try to register an icon for the same identifier, only one will be chosen (preventing redundancies).
