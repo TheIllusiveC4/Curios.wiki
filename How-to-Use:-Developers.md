@@ -12,6 +12,10 @@ The `CurioIMCMessage` object has several methods for controlling the attributes 
 * `setEnabled(boolean)`: Determines if the curio type is enabled by default. Disabling this will still trigger registration, but players will not be given any slots related to this type at the beginning. This does not guarantee that the player cannot enable slots for this type later on.
 * `setHidden(boolean)`: Determines if the slots for this curio type will show up in the default Curios GUI.
 
+### About Slot Identifiers
+
+Before you decide on a slot identifier, please first take a look at the [Frequently Used Slots](https://github.com/TheIllusiveC4/Curios/wiki/Frequently-Used-Slots) page for a list of suggested identifiers to use instead. This will make integrating with other mods that use the same basic slot types much smoother. If you're a developer and your mod implements one of these slot types and it's not on the list, or you would like to suggest a new frequently used slot type, please send me a message.
+
 ### Language Keys
 
 The default Curio GUI has hovered tooltips that identify the slots using lang file entries. The key format is `curios.identifier.<name>`. If you want your curio slot to use the default GUI and you are not using one of the common curio identifiers included in Curios, you will want to make sure that you have the appropriate language key entry in your lang files in order to format the tooltip correctly.
