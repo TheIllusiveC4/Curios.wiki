@@ -1,4 +1,6 @@
-This is a list of suggested slot types for developers so that frequently used slot types can smoothly integrate together. Each tag includes a list of mods that use it **(both required and optional dependents are included)**.
+This is a list of suggested slot types for developers so that frequently used slot types can smoothly integrate together. 
+
+Each tag includes a list of mods that use it **(both required and optional dependents are included)**.
 
 ### `curio` - Curios that can be worn anywhere.
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
