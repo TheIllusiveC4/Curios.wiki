@@ -4,18 +4,31 @@ This is a list of suggested slot types for developers so that frequently used sl
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 
 ### `back` - Capes, backpacks, or anything worn on the back.
+* [Backpacked](https://www.curseforge.com/minecraft/mc-mods/backpacked)
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
 * [Curious Elytra](https://www.curseforge.com/minecraft/mc-mods/curious-elytra)
 * [Curious Shulker Boxes](https://www.curseforge.com/minecraft/mc-mods/curious-shulker-boxes)
+* [Spartan Weaponry](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry)
 
 ### `belt` - Belts or anything worn around the waist.
 * [Azure RPG Items](https://www.curseforge.com/minecraft/mc-mods/azure-rpg-items)
 * [Behgameon](https://www.curseforge.com/minecraft/mc-mods/behgameon)
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
+* [Cyclic](https://www.curseforge.com/minecraft/mc-mods/cyclic)
+* [Engineer's Tools](https://www.curseforge.com/minecraft/mc-mods/engineers-tools)
+* [Gobber](https://www.curseforge.com/minecraft/mc-mods/gobber)
+* [Nature's Aura](https://www.curseforge.com/minecraft/mc-mods/natures-aura)
+* [Powder Power](https://www.curseforge.com/minecraft/mc-mods/powder-power)
+* [Reliquary](https://www.curseforge.com/minecraft/mc-mods/reliquary-v1-3)
+* [WeissRandom](https://www.curseforge.com/minecraft/mc-mods/weissrandom)
 
 ### `body` - Cloaks, mantles, shirts, or anything worn around the torso.
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
+* [Engineer's Tools](https://www.curseforge.com/minecraft/mc-mods/engineers-tools)
+* [Nature's Aura](https://www.curseforge.com/minecraft/mc-mods/natures-aura)
+* [Reliquary](https://www.curseforge.com/minecraft/mc-mods/reliquary-v1-3)
+* [WeissRandom](https://www.curseforge.com/minecraft/mc-mods/weissrandom)
 
 ### `charm` - Miscellaneous items.
 * [Angel Ring](https://www.curseforge.com/minecraft/mc-mods/angel-ring)
@@ -23,29 +36,43 @@ This is a list of suggested slot types for developers so that frequently used sl
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
 * [Curio of Undying](https://www.curseforge.com/minecraft/mc-mods/curio-of-undying)
+* [Cyclic](https://www.curseforge.com/minecraft/mc-mods/cyclic)
+* [Engineer's Tools](https://www.curseforge.com/minecraft/mc-mods/engineers-tools)
 * [Enigmatic Legacy](https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy)
 * [Mine and Slash](https://www.curseforge.com/minecraft/mc-mods/mine-and-slash-reloaded)
+* [Nature's Aura](https://www.curseforge.com/minecraft/mc-mods/natures-aura)
 
 ### `head` - Crowns, hats, or anything worn on top of the head.
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
+* [VanillaTweaks](https://www.curseforge.com/minecraft/mc-mods/vanillatweaks)
 
 ### `hands` - Gloves, gauntlets, or anything worn on hands.
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
+* [Cyclic](https://www.curseforge.com/minecraft/mc-mods/cyclic)
 
 ### `necklace` - Amulets, necklaces, or anything worn around the neck.
 * [Azure RPG Items](https://www.curseforge.com/minecraft/mc-mods/azure-rpg-items)
 * [Behgameon](https://www.curseforge.com/minecraft/mc-mods/behgameon)
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
+* [Cyclic](https://www.curseforge.com/minecraft/mc-mods/cyclic)
 * [Mine and Slash](https://www.curseforge.com/minecraft/mc-mods/mine-and-slash-reloaded)
+* [Nature's Aura](https://www.curseforge.com/minecraft/mc-mods/natures-aura)
+* [Potion Capsule](https://www.curseforge.com/minecraft/mc-mods/potion-capsule)
+* [Reliquary](https://www.curseforge.com/minecraft/mc-mods/reliquary-v1-3)
 
 ### `ring` - Rings or anything worn on the "fingers".
 * [Azure RPG Items](https://www.curseforge.com/minecraft/mc-mods/azure-rpg-items)
 * [Behgameon](https://www.curseforge.com/minecraft/mc-mods/behgameon)
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
-* [Mine and Slash](https://www.curseforge.com/minecraft/mc-mods/mine-and-slash-reloaded)
+* [C.O.M.B.A.T.](https://www.curseforge.com/minecraft/mc-mods/c-o-m-b-a-t)
+* [Cyclic](https://www.curseforge.com/minecraft/mc-mods/cyclic)
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
 * [Enigmatic Legacy](https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy)
+* [Gobber](https://www.curseforge.com/minecraft/mc-mods/gobber)
+* [Mine and Slash](https://www.curseforge.com/minecraft/mc-mods/mine-and-slash-reloaded)
+* [Nature's Aura](https://www.curseforge.com/minecraft/mc-mods/natures-aura)
 * [Ring of Inventory Cycle](https://www.curseforge.com/minecraft/mc-mods/ring-of-inventory-cycle)
 * [Ring of Ascension](https://www.curseforge.com/minecraft/mc-mods/rings-of-ascension)
+* [WeissRandom](https://www.curseforge.com/minecraft/mc-mods/weissrandom)
