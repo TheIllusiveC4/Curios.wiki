@@ -31,3 +31,6 @@ In addition, make sure you use the `curios` namespace. So your file's path will 
 
 ## Using the API
 In `CuriosAPI.class`, you'll find several helper methods to manipulate player curio slots in a variety of ways. This includes enabling/disabling types and adding/removing slots for particular types.
+
+## Additional Functionality
+For additional functionality for curio items, there's the `ICurio` interface available in the API. Simply implement this interface as a capability on your item(s).
