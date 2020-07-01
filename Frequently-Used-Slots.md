@@ -34,7 +34,7 @@ If you're a developer and you implement one of these slots and your mod is not o
 * [Reliquary](https://www.curseforge.com/minecraft/mc-mods/reliquary-v1-3)
 * [WeissRandom](https://www.curseforge.com/minecraft/mc-mods/weissrandom)
 
-### (1.16+) `bracelet`
+### (1.16+) `bracelet`- Bracelets or anything worn around the wrist.
 
 ### `charm` - Miscellaneous items.
 * [Angel Ring](https://www.curseforge.com/minecraft/mc-mods/angel-ring)
