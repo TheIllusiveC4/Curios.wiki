@@ -1,3 +1,21 @@
+## Adding to Your Project:
+
+Add the following to your build.gradle file:
+```
+repositories {
+    maven {
+        url = "https://maven.theillusivec4.top/"
+    }
+}
+
+dependencies {
+    modImplementation "top.theillusivec4.curios:Curios:${version}"
+    modCompile "top.theillusivec4.curios:Curios:${version}:api"
+}
+```
+
+Replace ${version} with the version of Curios that you want to use.
+
 ## Creating a New Slot Type
 Use the `CuriosApi#enqueueSlotType(BuildScheme, SlotTypeInfo)` method to send the necessary information. Call the method in your mod's common `onInitialize` method.
 
