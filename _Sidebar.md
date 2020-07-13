@@ -12,3 +12,5 @@
 * [How to Use: Forge Users](https://github.com/TheIllusiveC4/Curios/wiki/Pre-1.16-How-to-Use:-Users)
 
 # Fabric
+* [How to Use: Fabric Developers](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Fabric-Developers)
+* [How to Use: Fabric Users](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Fabric-Users)
