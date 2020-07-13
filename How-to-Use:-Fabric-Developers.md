@@ -6,6 +6,10 @@ repositories {
     maven {
         url = "https://maven.theillusivec4.top/"
     }
+    maven {
+	name = "Ladysnake Libs"
+	url = 'https://dl.bintray.com/ladysnake/libs'
+    }
 }
 
 dependencies {
