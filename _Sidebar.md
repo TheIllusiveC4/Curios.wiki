@@ -1,3 +1,14 @@
+# Core
+* [Common Slot Types](https://github.com/TheIllusiveC4/Curios/wiki/Frequently-Used-Slots)
+* [Commands](https://github.com/TheIllusiveC4/Curios/wiki/Commands)
+
 # Forge
+## Current
+* [How to Use: Forge Developers](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Developers)
+* [How to Use: Forge Users](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Users)
+
+## Legacy (pre-1.16)
+* [How to Use: Forge Developers](https://github.com/TheIllusiveC4/Curios/wiki/Pre-1.16-How-to-Use:-Developers)
+* [How to Use: Forge Users](https://github.com/TheIllusiveC4/Curios/wiki/Pre-1.16-How-to-Use:-Users)
 
 # Fabric
