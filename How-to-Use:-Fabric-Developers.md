@@ -1,7 +1,7 @@
 ## Creating a New Curio Type
 Use the `CuriosApi#enqueueSlotType(BuildScheme, SlotTypeInfo)` method to send the necessary information. Call the method in your mod's common `onInitialize` method.
 
-The first BuildScheme parameter has two types: REGISTER and MODIFY. REGISTER will create a new slot type if it does not find one already. MODIFY will only use the information you send to modify existing slot types and will never create a new one by itself.
+The first BuildScheme parameter has two types: `REGISTER` and `MODIFY`. `REGISTER` will create a new slot type if it does not find one already. `MODIFY` will only use the information you send to modify existing slot types and will never create a new one by itself.
 
 The second parameter is a SlotTypeInfo object of the format `new SlotTypeInfo.Builder(String).build()`, with the inner String parameter being a unique identifier for the curio type. Note that duplicate identifiers across multiple mods will be merged together. It is recommended to use identifiers that are as common and generic as possible for your particular use-case to avoid redundancies.
 
