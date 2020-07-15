@@ -62,6 +62,13 @@ ItemComponentCallbackV2.event(/*your item*/).register(
 
 ### Rendering Curios
 `IRenderableCurio` is the component that needs to be attached to enable rendering for curios. Since this interface may access client-only classes and methods, make sure that you only attempt to initialize this on the client.
+```
+ItemComponentCallbackV2.event(/*your item*/).register(
+        ((item, itemStack, componentContainer) -> componentContainer
+            .put(CuriosComponent.ITEM_RENDER, new IRenderableCurio() {
+                //// Your implementation
+            })));
+```
 
 ## Using the API
 In `CuriosApi#getSlotHelper`, you'll find several helper methods to manipulate player curio slots in a variety of ways. This includes enabling/disabling types and adding/removing slots for particular types. Please note that slot types are **server-side only**. This means that an instance of `ISlotHelper` can only exist on a server and will return null if attempting to access on the client. The client does not have any knowledge of slot types, only its identifiers and associated stack holders.
