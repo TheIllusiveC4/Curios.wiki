@@ -19,6 +19,12 @@ The `SlotTypeMessage.Builder` object has several methods for controlling the att
 
 Before you decide on a slot identifier, please first take a look at the [Frequently Used Slots](https://github.com/TheIllusiveC4/Curios/wiki/Frequently-Used-Slots) page for a list of suggested identifiers to use instead. In addition, before hardcoding your own unique identifier, please take a look at `SlotTypePreset` to see if you can utilize one of the suggested presets. This will make integrating with other mods that use the same basic slot types much smoother. If you're a developer and your mod implements one of these slot types and it's not on the list, or you would like to suggest a new frequently used slot type, please send me a message.
 
+### Slot Icon Textures
+
+Curios supports custom slot icon textures, but in order to let Minecraft know where to find it, you'll likely have to stitch your textures into the atlas first. Simply subscribe to the `TextureStitchEvent.Pre` event during mod loading (and note that this is all done client-side) and use `evt.addSprite` to add your sprite. The `ResourceLocation` you need to pass in is generally of the form `modid:` and then the path **within the textures folder**.
+
+Example: `evt.addSprite(new ResourceLocation(MODID, "item/empty_curio_slot"));`
+
 ### Language Keys
 
 The default Curio GUI has hovered tooltips that identify the slots using lang file entries. The key format is `curios.identifier.<name>`. If you want your curio slot to use the default GUI and you are not using one of the common curio identifiers included in Curios, you will want to make sure that you have the appropriate language key entry in your lang files in order to format the tooltip correctly.
