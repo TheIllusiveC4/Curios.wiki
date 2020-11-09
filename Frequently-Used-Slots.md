@@ -15,6 +15,7 @@ If you're a developer and you implement one of these slots and your mod is not o
 * [Spartan Weaponry](https://www.curseforge.com/minecraft/mc-mods/spartan-weaponry)
 
 ### `belt` - Belts or anything worn around the waist.
+* [Artifacts](https://www.curseforge.com/minecraft/mc-mods/artifacts)
 * [Azure RPG Items](https://www.curseforge.com/minecraft/mc-mods/azure-rpg-items)
 * [Behgameon](https://www.curseforge.com/minecraft/mc-mods/behgameon)
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
@@ -49,15 +50,18 @@ If you're a developer and you implement one of these slots and your mod is not o
 * [Nature's Aura](https://www.curseforge.com/minecraft/mc-mods/natures-aura)
 
 ### `head` - Crowns, hats, or anything worn on top of the head.
+* [Artifacts](https://www.curseforge.com/minecraft/mc-mods/artifacts)
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
 * [VanillaTweaks](https://www.curseforge.com/minecraft/mc-mods/vanillatweaks)
 
 ### `hands` - Gloves, gauntlets, or anything worn on hands.
+* [Artifacts](https://www.curseforge.com/minecraft/mc-mods/artifacts)
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
 * [Cyclic](https://www.curseforge.com/minecraft/mc-mods/cyclic)
 
 ### `necklace` - Amulets, necklaces, or anything worn around the neck.
+* [Artifacts](https://www.curseforge.com/minecraft/mc-mods/artifacts)
 * [Azure RPG Items](https://www.curseforge.com/minecraft/mc-mods/azure-rpg-items)
 * [Behgameon](https://www.curseforge.com/minecraft/mc-mods/behgameon)
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
