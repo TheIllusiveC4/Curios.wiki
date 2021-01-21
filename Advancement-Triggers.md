@@ -13,7 +13,7 @@ This will trigger when the player equips a Curious Ring in any slot.
         "trigger": "curios:equip_curio",
         "conditions": {
             "item": {
-                "item": "curios:curious_ring",
+                "item": "curios:curious_ring"
             }
         }
     }
