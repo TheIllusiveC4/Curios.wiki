@@ -48,6 +48,7 @@ If you're a developer and you implement one of these slots and your mod is not o
 * [Enigmatic Legacy](https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy)
 * [Mine and Slash](https://www.curseforge.com/minecraft/mc-mods/mine-and-slash-reloaded)
 * [Nature's Aura](https://www.curseforge.com/minecraft/mc-mods/natures-aura)
+* [Void Totem](https://www.curseforge.com/minecraft/mc-mods/voidtotem)
 
 ### `head` - Crowns, hats, or anything worn on top of the head.
 * [Artifacts](https://www.curseforge.com/minecraft/mc-mods/artifacts)
