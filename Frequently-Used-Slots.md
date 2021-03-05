@@ -9,6 +9,7 @@ If you're a developer and you implement one of these slots and your mod is not o
 
 ### `back` - Capes, backpacks, or anything worn on the back.
 * [Backpacked](https://www.curseforge.com/minecraft/mc-mods/backpacked)
+* [Better Animals Plus](https://www.curseforge.com/minecraft/mc-mods/betteranimalsplus)
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
 * [Curious Elytra](https://www.curseforge.com/minecraft/mc-mods/curious-elytra)
 * [Curious Shulker Boxes](https://www.curseforge.com/minecraft/mc-mods/curious-shulker-boxes)
