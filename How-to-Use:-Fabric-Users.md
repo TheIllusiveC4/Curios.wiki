@@ -1,17 +1,16 @@
 ## Creating a New Slot Type
 Mods should be registering their own slot types, but sometimes you may want to register your own.
 
-Go into the `config` folder and open the `curios.json5` file.
+Go into the `config` folder and open the `curios.json` file.
 
 You should see something like this:
 ```
-"curios": {}
+{}
 ```
-Likely, you will have loaded your world with slot types created by mods so your field won't be empty like the above.
 
 Let's take a simple example:
 ```
-"curios": {
+{
   "ring": {
     "size": 2,
     "icon": "curios:item/empty_ring_slot",
@@ -25,8 +24,6 @@ Let's take a simple example:
 ```
 
 The above will basically create a slot type with the `ring` identifier with the appropriate properties.
-
-Please note that **all of the fields are necessary**. The config will fail if any of them are missing.
 
 Here's the description of the properties:
 
