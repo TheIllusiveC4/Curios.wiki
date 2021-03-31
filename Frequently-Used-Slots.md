@@ -45,6 +45,7 @@ If you're a developer and you implement one of these slots and your mod is not o
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
 * [Curio of Undying](https://www.curseforge.com/minecraft/mc-mods/curio-of-undying)
 * [Cyclic](https://www.curseforge.com/minecraft/mc-mods/cyclic)
+* [Dark Utilities](https://www.curseforge.com/minecraft/mc-mods/dark-utilities)
 * [Engineer's Tools](https://www.curseforge.com/minecraft/mc-mods/engineers-tools)
 * [Enigmatic Legacy](https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy)
 * [Mine and Slash](https://www.curseforge.com/minecraft/mc-mods/mine-and-slash-reloaded)
