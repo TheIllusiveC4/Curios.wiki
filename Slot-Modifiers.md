@@ -13,7 +13,7 @@ The main method modders should use is `ICuriosHelper#addSlotModifier(Multimap, S
 - `double` - The amount of the modifier.
 - `AttributeModifier.Operation` - The type of operation of the modifier. All operations are supported.
 
-# Example
+## Example
 A very typical example of how a modder could override their `ICurio#getAttributeModifiers(SlotContext, UUID)` implementation to incorporate a slot modifier that adds 6 ring slots when equipped in addition to its normal attribute modifier for movement speed.
 
 ```java
@@ -26,3 +26,16 @@ public Multimap<Attribute, AttributeModifier> getAttributeModifiers(SlotContext 
 }
 ```
 
+# Permanent Modifiers
+
+Sometimes, modders might want to add ways to permanently change the amount of slots a player has. This could be due to advancements, or getting past certain stages, or obtaining a certain item, or anything really. The way to do this is to obtain the `ICurioStacksHandler` instance of the slot you're looking for and add an attribute modifier using `ICurioStacksHandler#addPermanentModifier(AttributeModifier)`.
+
+## Example
+An example how a modder could permanently add 2 more ring slots to a player.
+```java
+CuriosApi.getCuriosHelper().getCuriosHandler(player).ifPresent(handler -> {
+  handler.getStacksHandler("ring").ifPresent(stacks -> {
+    stacks.addPermanentModifier(new AttributeModifier(uuid, "name", 2, AttributeModifier.Operation.ADDITION));
+  });
+});
+```
