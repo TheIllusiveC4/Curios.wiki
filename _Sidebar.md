@@ -4,7 +4,7 @@
 
 # Forge
 ## Current
-* [1.16.5 to 1.17: Updates and Changes](https://github.com/TheIllusiveC4/Curios/wiki/1.16.5-to-1.17:-Updates-and-Changes)
+* [1.16.5 to 1.17-1.18: Updates and Changes](https://github.com/TheIllusiveC4/Curios/wiki/1.16.5-to-1.17-and-1.18:-Updates-and-Changes)
 * [How to Use: Forge Developers](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Developers)
 * [How to Use: Forge Users](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Users)
 * [Advancement Triggers](https://github.com/TheIllusiveC4/Curios/wiki/Advancement-Triggers)
