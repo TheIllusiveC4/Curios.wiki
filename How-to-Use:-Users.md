@@ -16,7 +16,6 @@ The above will basically create a slot type with the `ring` identifier. Here are
 * `size` - The number of slots to give by default.
 * `icon` - The location of the resource to use as the icon.
 * `priority` - The numbered priority of the slot type, to determine ordering when applicable. Higher priority is greater.
-* `locked` - (true or false) Determines if the slot type is locked and unavailable by default.
 * `visible` - (true or false) Determines if the slot type is visible by default, used by the Curios GUI to determine if the slot should be shown.
 * `hasCosmetic` - (true or false) Determines if the slot type has cosmetic slots next to the equipment slot.
 * `override` - (true or false) Determines if these settings should override previous settings instead of merging with them.
