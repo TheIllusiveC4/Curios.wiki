@@ -6,6 +6,8 @@ Modders, modpack developers, and users can register their own slot textures to b
 
 Create a new resource directory `assets/curios/textures/slot` and place any `.png` file in the `slot` folder.
 
+**Note: As of 1.19.3, the directory does not need to be in the `curios` namespace. This method will work with any namespace as long as the directory is still `(namespace)/textures/slot`.**
+
 For modders, this directory should be created in the mod's resources folder.
 
 For modpack developers and users, this directory should be created in a resource pack or any asset management system such as KubeJS.
