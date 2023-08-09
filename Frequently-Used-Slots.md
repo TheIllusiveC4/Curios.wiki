@@ -31,6 +31,7 @@ If you're a developer and you implement one of these slots and your mod is not o
 ### `body` - Cloaks, mantles, shirts, or anything worn around the torso.
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
+* [Chromatic Arsenal](https://www.curseforge.com/minecraft/mc-mods/chromatic-arsenal)
 * [Engineer's Tools](https://www.curseforge.com/minecraft/mc-mods/engineers-tools)
 * [Nature's Aura](https://www.curseforge.com/minecraft/mc-mods/natures-aura)
 * [Reliquary](https://www.curseforge.com/minecraft/mc-mods/reliquary-v1-3)
@@ -43,6 +44,7 @@ If you're a developer and you implement one of these slots and your mod is not o
 * [Behgameon](https://www.curseforge.com/minecraft/mc-mods/behgameon)
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
+* [Chromatic Arsenal](https://www.curseforge.com/minecraft/mc-mods/chromatic-arsenal)
 * [Curio of Undying](https://www.curseforge.com/minecraft/mc-mods/curio-of-undying)
 * [Cyclic](https://www.curseforge.com/minecraft/mc-mods/cyclic)
 * [Dark Utilities](https://www.curseforge.com/minecraft/mc-mods/dark-utilities)
@@ -80,6 +82,7 @@ If you're a developer and you implement one of these slots and your mod is not o
 * [Behgameon](https://www.curseforge.com/minecraft/mc-mods/behgameon)
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
 * [C.O.M.B.A.T.](https://www.curseforge.com/minecraft/mc-mods/c-o-m-b-a-t)
+* [Chromatic Arsenal](https://www.curseforge.com/minecraft/mc-mods/chromatic-arsenal)
 * [Cyclic](https://www.curseforge.com/minecraft/mc-mods/cyclic)
 * [BountifulBaubles](https://www.curseforge.com/minecraft/mc-mods/bountifulbaubles)
 * [Enigmatic Legacy](https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy)
