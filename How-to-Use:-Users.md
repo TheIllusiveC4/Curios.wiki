@@ -15,7 +15,7 @@ The above will basically create a slot type with the `ring` identifier. Here are
 * `identifier` - The unique identifier of the slot type. Please refer to [this page](https://github.com/TheIllusiveC4/Curios/wiki/Frequently-Used-Slots) for preset slot types that you could utilize if applicable, which will give you automatic localization and icon settings.
 * `size` - The number of slots to give by default.
 * `icon` - The location of the resource to use as the icon. The format is `"modid:path"` with path beginning after `textures`. If your icon is in `textures/item/` then you would only include `item/`.
-* `priority` - The numbered priority of the slot type, to determine ordering when applicable. Higher priority is greater.
+* `priority` - The numbered priority of the slot type, to determine ordering when applicable. The lower the number, the closer it will be to the top of the GUI.
 * `visible` - (true or false) Determines if the slot type is visible by default, used by the Curios GUI to determine if the slot should be shown.
 * `hasCosmetic` - (true or false) Determines if the slot type has cosmetic slots next to the equipment slot.
 * `override` - (true or false) Determines if these settings should override previous settings instead of merging with them.
