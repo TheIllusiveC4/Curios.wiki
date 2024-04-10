@@ -38,7 +38,7 @@ The default Curio GUI has hovered tooltips that identify the slots using lang fi
 
 ## Marking Items with Curio Types
 Curio item classification relies on the vanilla tag system, customizable by users with data packs. Read more about tags [here](https://minecraft.gamepedia.com/Tag) and data packs [here](https://minecraft.gamepedia.com/Data_pack).
-Make sure you are using item tags, and not block tags or any others. In addition, make sure you use the `curios` namespace. So your file's path will look like `data/curios/tags/items`. The tag itself must be the same as the identifier of the curio type you want to classify it to. For instance, `ring.json` if the identifier is **ring**.
+Make sure you are using item tags, and not block tags or any others. In addition, make sure you use the `curios` namespace. So your file's path will look like `data/curios/tags/items`. The tag itself must be the same as the identifier of the curio type you want to classify it to. For instance, `ring.json` if the identifier is **ring**. Also, be sure that your tag file is all lowercased otherwise it may not be read accurately.
 
 ## Guided Walkthrough
 Let's go through the process step-by-step in order to understand how to make a new Curio slot and assign an item to that slot. For this walkthrough, we're going to make an "Eggs" slot and assign the egg item to that slot.
